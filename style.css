@@ -190,6 +190,63 @@ main {
   color: var(--bark);
 }
 
+/* ===== BUDOWA (rysunek + legenda) ===== */
+.anatomy {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+}
+
+.anatomy-legend {
+  columns: 2 280px;         /* legenda w 2 kolumnach (na telefonie w 1) */
+  column-gap: 32px;
+}
+
+.anatomy-legend li {
+  margin-bottom: 8px;
+  break-inside: avoid;      /* jeden punkt nie rozdziela się na dwie kolumny */
+}
+
+/* ===== NAJCZĘSTSZE PYTANIA ===== */
+.faq-question {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 14px 44px 14px 16px;
+  position: relative;
+  border: none;
+  border-radius: 12px;
+  background: #f1f6ec;
+  color: var(--leaf-dark);
+  font: inherit;            /* ta sama czcionka co reszta strony */
+  font-weight: bold;
+  text-align: left;
+  cursor: pointer;
+}
+
+.faq-question:hover {
+  background: #e2eed8;
+}
+
+/* Strzałka po prawej stronie pytania */
+.faq-question::after {
+  content: "▼";
+  position: absolute;
+  right: 16px;
+  transition: transform 0.2s;
+}
+
+/* Gdy pytanie jest otwarte (JS ustawia aria-expanded="true"), strzałka się obraca */
+.faq-question[aria-expanded="true"]::after {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  padding: 4px 16px;
+  border-left: 4px solid var(--leaf);
+  margin-left: 12px;
+}
+
 /* ===== TABELA ROZMIARÓW ===== */
 table {
   width: 100%;

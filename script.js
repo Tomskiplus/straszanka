@@ -35,3 +35,29 @@ buttons.forEach(function (button) {
     showSize(button);
   });
 });
+
+// ===== NAJCZĘSTSZE PYTANIA =====
+// Kliknięcie pytania pokazuje odpowiedź, a drugie kliknięcie ją chowa.
+// Działa jak płytka naciskowa w Minecrafcie: wciśniesz i drzwi się otwierają, wciśniesz znowu i się zamykają.
+
+const questions = document.querySelectorAll(".faq-question");
+
+// Funkcja: otwiera albo zamyka jedno pytanie
+function toggleAnswer(question) {
+  // Odpowiedź to element zaraz pod przyciskiem
+  const answer = question.nextElementSibling;
+
+  // Czy pytanie jest teraz otwarte? (aria-expanded to "true" albo "false")
+  const isOpen = question.getAttribute("aria-expanded") === "true";
+
+  // Odwracamy stan: otwarte -> zamknięte, zamknięte -> otwarte
+  question.setAttribute("aria-expanded", String(!isOpen));
+  answer.hidden = isOpen; // jeśli było otwarte, to teraz chowamy
+}
+
+// Każdemu pytaniu dodajemy reakcję na kliknięcie
+questions.forEach(function (question) {
+  question.addEventListener("click", function () {
+    toggleAnswer(question);
+  });
+});

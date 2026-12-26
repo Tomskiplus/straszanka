@@ -31,9 +31,11 @@
     <a href="#o-gatunku">O gatunku</a>
     <a href="#galeria">Galeria</a>
     <a href="#rozmiary">Rozmiary</a>
+    <a href="#budowa">Budowa</a>
     <a href="#jedzenie">Jedzenie</a>
     <a href="#warunki">Warunki</a>
     <a href="#cykl">Cykl życia</a>
+    <a href="#pytania">Pytania</a>
     <a href="#sprzedaz">Sprzedaż</a>
   </nav>
 
@@ -103,6 +105,29 @@
       <p id="size-label" class="size-label">Kliknij przycisk powyżej 👆</p>
     </section>
 
+    <!-- ===== SEKCJA: BUDOWA CIAŁA (rysunek SVG zrobiony w kodzie) ===== -->
+    <section id="budowa" class="card">
+      <h2>🔬 Budowa straszyka</h2>
+      <p>Straszyk to <strong>owad</strong>, więc tak jak każdy owad ma <strong>6 nóg</strong> i ciało złożone
+        z <strong>3 części</strong>: głowy, tułowia i odwłoka. Znajdź numerki na rysunku:</p>
+      <img class="anatomy" src="assets/anatomia.svg" alt="Schemat budowy straszyka z góry: czułki, oczy, głowa, trzy części tułowia, małe skrzydła, odwłok, pokładełko, nogi z płatkami, kolce">
+      <ol class="anatomy-legend">
+        <li><strong>Czułki</strong> służą do wąchania i dotykania, czyli sprawdzania, co jest dookoła.</li>
+        <li><strong>Oczy</strong> są złożone z wielu malutkich oczek.</li>
+        <li><strong>Głowa</strong>: tu są oczy, czułki i pyszczek do gryzienia liści.</li>
+        <li><strong>Przedtułów</strong>, 1. część tułowia. Wyrasta z niego przednia para nóg.</li>
+        <li><strong>Śródtułów</strong>, 2. część tułowia, najdłuższa. Wyrasta z niego środkowa para nóg.</li>
+        <li><strong>Zatułów</strong>, 3. część tułowia. Wyrasta z niego tylna para nóg.</li>
+        <li><strong>Skrzydła</strong>: samica ma tylko malutkie i <strong>nie lata</strong>. Samiec ma duże i umie latać.</li>
+        <li><strong>Odwłok</strong>, tył ciała z pierścieni (segmentów). Gdy straszyk się boi, zawija go do góry jak skorpion.</li>
+        <li><strong>Koniec odwłoka</strong> (pokładełko): tędy samica składa jaja.</li>
+        <li><strong>Udo</strong> z płaskim „płatkiem”, który udaje kawałek suchego liścia.</li>
+        <li><strong>Goleń</strong>, środkowa część nogi. Też ma kolce i płatki.</li>
+        <li><strong>Stopa z pazurkami</strong>: dzięki nim straszyk trzyma się gałązek, a nawet szyby!</li>
+        <li><strong>Kolce</strong> sprawiają, że straszyk jest trudny do zjedzenia dla ptaków i jaszczurek.</li>
+      </ol>
+    </section>
+
     <!-- ===== SEKCJA: JEDZENIE ===== -->
     <section id="jedzenie" class="card">
       <h2>🍃 Co je?</h2>
@@ -149,6 +174,64 @@
         <li><strong>Rośnie 🌱</strong> i <strong>linieje 5–6 razy</strong>. Za każdym razem jest większy i bardziej „liściasty”.</li>
         <li><strong>Dorosły 🍂</strong> jest po ok. <strong>4–6 miesiącach</strong>. Samica żyje zwykle <strong>ok. roku</strong>, samiec krócej.</li>
       </ol>
+    </section>
+
+    <!-- ===== SEKCJA: NAJCZĘSTSZE PYTANIA (rozwijane w JS) ===== -->
+    <section id="pytania" class="card">
+      <h2>❓ Najczęstsze pytania</h2>
+      <p>Kliknij pytanie, żeby zobaczyć odpowiedź.</p>
+      <!-- Każde pytanie to przycisk, a pod nim schowana odpowiedź (atrybut hidden = schowane).
+           JS po kliknięciu pokazuje albo chowa odpowiedź. -->
+      <div class="faq">
+        <button class="faq-question" aria-expanded="false">Czy straszyk gryzie albo jest jadowity?</button>
+        <div class="faq-answer" hidden>
+          <p><strong>Nie.</strong> Nie ma jadu i nie gryzie ludzi. Gdy się przestraszy, zawija odwłok jak skorpion
+            i może lekko ukłuć kolcami na nogach. To tylko „straszenie”, stąd nazwa straszyk!</p>
+        </div>
+
+        <button class="faq-question" aria-expanded="false">Czy mogę wziąć go na rękę?</button>
+        <div class="faq-answer" hidden>
+          <p>Tak, ale delikatnie. Podłóż rękę i poczekaj, aż sam na nią wejdzie. <strong>Nigdy nie łap go za nogi</strong>,
+            bo może ją odrzucić, żeby uciec. Młodym noga odrasta przy linieniu, dorosłym już nie.
+            Nie bierz go na rękę w czasie linienia.</p>
+        </div>
+
+        <button class="faq-question" aria-expanded="false">Ile kosztuje utrzymanie straszyka?</button>
+        <div class="faq-answer" hidden>
+          <p>Prawie nic! Jeżyna rośnie za darmo, potrzebny jest tylko ręcznik papierowy i woda do spryskiwania.
+            Jedyny większy wydatek to terrarium, kupowane raz. Maluch może na początku mieszkać w małym pudełku z dziurkami.</p>
+        </div>
+
+        <button class="faq-question" aria-expanded="false">Co robić zimą, gdy nie ma liści?</button>
+        <div class="faq-answer" hidden>
+          <p>Jeżyna ma zielone liście <strong>także zimą</strong>, często pod śniegiem albo w krzakach przy lesie.
+            Gałązki wstawione do wody w domu długo zostają świeże. Można też zrobić zapas jesienią.</p>
+        </div>
+
+        <button class="faq-question" aria-expanded="false">Czy potrzebny jest samiec, żeby były małe?</button>
+        <div class="faq-answer" hidden>
+          <p><strong>Nie.</strong> Samica sama składa jaja, z których wykluwają się same samiczki.
+            Z samcem jaja wykluwają się zwykle szybciej i rodzą się i samce, i samice.</p>
+        </div>
+
+        <button class="faq-question" aria-expanded="false">Ile czasu dziennie zajmuje opieka?</button>
+        <div class="faq-answer" hidden>
+          <p>Kilka minut: spryskać terrarium wodą co 1–2 dni i co kilka dni wymienić liście.
+            Raz w tygodniu warto wymienić ręcznik papierowy i zebrać jaja.</p>
+        </div>
+
+        <button class="faq-question" aria-expanded="false">Jak przewieźć kupionego malucha do domu?</button>
+        <div class="faq-answer" hidden>
+          <p>W małym pudełku z dziurkami, z ręcznikiem papierowym na dnie i listkiem jeżyny.
+            Nie zostawiaj go w zimnie ani w gorącym samochodzie. W domu od razu przenieś go do jego pojemnika.</p>
+        </div>
+
+        <button class="faq-question" aria-expanded="false">Jak długo żyje straszyk?</button>
+        <div class="faq-answer" hidden>
+          <p>Samica zwykle <strong>około roku</strong> (czasem dłużej), a samiec kilka miesięcy krócej.
+            Przez ten czas samica może złożyć bardzo dużo jaj!</p>
+        </div>
+      </div>
     </section>
 
     <!-- ===== SEKCJA: SPRZEDAŻ ===== -->

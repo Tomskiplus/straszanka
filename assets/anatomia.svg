@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title">
+  <title id="title">Uproszczony schemat budowy straszyka australijskiego, widok z góry, z ponumerowanymi częściami ciała</title>
+
+  <!-- SVG = rysunek z kształtów. Liczby to współrzędne (x w prawo, y w dół), jak kratki na siatce. -->
+
+  <!-- ===== TŁO ===== -->
+  <rect width="900" height="520" rx="16" fill="#f1f6ec"/>
+
+  <!-- ===== CZUŁKI (cienkie, wygięte linie z przodu głowy) ===== -->
+  <g fill="none" stroke="#6b4320" stroke-width="3" stroke-linecap="round">
+    <path d="M175,250 Q120,200 60,150"/>
+    <path d="M175,270 Q120,320 60,370"/>
+  </g>
+
+  <!-- ===== NOGI: 3 pary. Każda noga = udo, goleń, stopa ===== -->
+  <!-- Grupa "legs-top" to nogi z górnej strony. Dolne są takie same, tylko odbite lustrzanie. -->
+  <g id="legs-top" stroke="#6b4320" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- przednia noga -->
+    <polyline points="250,246 210,150 140,95 110,80"/>
+    <!-- środkowa noga -->
+    <polyline points="340,240 330,140 380,70 405,55"/>
+    <!-- tylna noga -->
+    <polyline points="420,238 470,150 560,110 590,100"/>
+  </g>
+  <!-- "Liściaste" płatki na udach, czyli to, co udaje suche liście -->
+  <g id="lobes-top" fill="#c89b63" stroke="#8a5a2b" stroke-width="2">
+    <polygon points="248,242 238,192 212,152 230,205"/>
+    <polygon points="340,238 318,185 330,140 348,192"/>
+    <polygon points="420,236 438,178 470,150 455,205"/>
+  </g>
+  <!-- Pazurki na końcach stóp -->
+  <g id="claws-top" stroke="#4a2e15" stroke-width="2" stroke-linecap="round">
+    <line x1="110" y1="80" x2="100" y2="70"/><line x1="110" y1="80" x2="98" y2="82"/>
+    <line x1="405" y1="55" x2="410" y2="42"/><line x1="405" y1="55" x2="418" y2="50"/>
+    <line x1="590" y1="100" x2="600" y2="90"/><line x1="590" y1="100" x2="602" y2="102"/>
+  </g>
+  <!-- Lustrzane odbicie nóg na dół: przesuwamy w dół o 520 i odwracamy (scale 1,-1) -->
+  <g transform="translate(0,520) scale(1,-1)">
+    <use href="#legs-top"/>
+    <use href="#lobes-top"/>
+    <use href="#claws-top"/>
+  </g>
+
+  <!-- ===== ODWŁOK (długi tył ciała) ===== -->
+  <path d="M445,240 C500,215 600,215 680,235 L790,255 L800,260 L790,265 L680,285 C600,305 500,305 445,280 Z"
+        fill="#a8743f" stroke="#6b4320" stroke-width="3"/>
+  <!-- Płatki na brzegach odwłoka -->
+  <g fill="#c89b63" stroke="#8a5a2b" stroke-width="2">
+    <polygon points="560,220 590,200 612,221"/>
+    <polygon points="650,228 675,210 692,237"/>
+    <polygon points="560,300 590,320 612,299"/>
+    <polygon points="650,292 675,310 692,283"/>
+  </g>
+  <!-- Linie między segmentami (odwłok składa się z pierścieni) -->
+  <g stroke="#6b4320" stroke-width="2">
+    <line x1="480" y1="230" x2="480" y2="290"/>
+    <line x1="515" y1="224" x2="515" y2="296"/>
+    <line x1="550" y1="221" x2="550" y2="299"/>
+    <line x1="585" y1="221" x2="585" y2="299"/>
+    <line x1="620" y1="223" x2="620" y2="297"/>
+    <line x1="655" y1="229" x2="655" y2="291"/>
+    <line x1="690" y1="237" x2="690" y2="283"/>
+    <line x1="725" y1="243" x2="725" y2="277"/>
+    <line x1="755" y1="249" x2="755" y2="271"/>
+  </g>
+  <!-- Koniec odwłoka (pokładełko) - tędy samica składa jaja -->
+  <polygon points="798,255 848,252 848,268 798,265" fill="#6b4320"/>
+
+  <!-- ===== TUŁÓW: 3 części ===== -->
+  <ellipse cx="420" cy="260" rx="32" ry="24" fill="#a8743f" stroke="#6b4320" stroke-width="3"/> <!-- zatułów -->
+  <!-- malutkie skrzydła samicy (nie umie latać) -->
+  <ellipse cx="432" cy="243" rx="22" ry="9" fill="#d9b58a" stroke="#8a5a2b" stroke-width="2"/>
+  <ellipse cx="432" cy="277" rx="22" ry="9" fill="#d9b58a" stroke="#8a5a2b" stroke-width="2"/>
+  <ellipse cx="335" cy="260" rx="56" ry="21" fill="#a8743f" stroke="#6b4320" stroke-width="3"/> <!-- śródtułów -->
+  <ellipse cx="255" cy="260" rx="26" ry="17" fill="#a8743f" stroke="#6b4320" stroke-width="3"/> <!-- przedtułów -->
+
+  <!-- Kolce na tułowiu -->
+  <g fill="#4a2e15">
+    <polygon points="296,242 300,228 304,242"/>
+    <polygon points="316,240 320,226 324,240"/>
+    <polygon points="346,240 350,226 354,240"/>
+    <polygon points="366,242 370,228 374,242"/>
+    <polygon points="296,278 300,292 304,278"/>
+    <polygon points="316,280 320,294 324,280"/>
+    <polygon points="346,280 350,294 354,280"/>
+    <polygon points="366,278 370,292 374,278"/>
+  </g>
+
+  <!-- ===== GŁOWA i OCZY ===== -->
+  <ellipse cx="200" cy="260" rx="30" ry="24" fill="#a8743f" stroke="#6b4320" stroke-width="3"/>
+  <circle cx="186" cy="244" r="6" fill="#2b2118"/>
+  <circle cx="186" cy="276" r="6" fill="#2b2118"/>
+
+  <!-- ===== NUMERKI (żółte kółka). Legenda z opisami jest na stronie pod rysunkiem. ===== -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle">
+    <g fill="#f3c14b" stroke="#2b2118" stroke-width="2">
+      <circle cx="52" cy="128" r="14"/>   <!-- 1 czułki -->
+      <circle cx="192" cy="214" r="14"/>  <!-- 2 oczy -->
+      <circle cx="206" cy="260" r="14"/>  <!-- 3 głowa -->
+      <circle cx="255" cy="260" r="14"/>  <!-- 4 przedtułów -->
+      <circle cx="335" cy="260" r="14"/>  <!-- 5 śródtułów -->
+      <circle cx="410" cy="260" r="14"/>  <!-- 6 zatułów -->
+      <circle cx="470" cy="215" r="14"/>  <!-- 7 skrzydła -->
+      <circle cx="600" cy="260" r="14"/>  <!-- 8 odwłok -->
+      <circle cx="862" cy="236" r="14"/>  <!-- 9 koniec odwłoka -->
+      <circle cx="306" cy="175" r="14"/>  <!-- 10 udo -->
+      <circle cx="372" cy="112" r="14"/>  <!-- 11 goleń -->
+      <circle cx="428" cy="38" r="14"/>   <!-- 12 stopa -->
+      <circle cx="285" cy="215" r="14"/>  <!-- 13 kolce -->
+    </g>
+    <g fill="#2b2118">
+      <text x="52" y="133">1</text>
+      <text x="192" y="219">2</text>
+      <text x="206" y="265">3</text>
+      <text x="255" y="265">4</text>
+      <text x="335" y="265">5</text>
+      <text x="410" y="265">6</text>
+      <text x="470" y="220">7</text>
+      <text x="600" y="265">8</text>
+      <text x="862" y="241">9</text>
+      <text x="306" y="180">10</text>
+      <text x="372" y="117">11</text>
+      <text x="428" y="43">12</text>
+      <text x="285" y="220">13</text>
+    </g>
+  </g>
+
+  <!-- Podpis na dole rysunku -->
+  <text x="450" y="505" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#6b4320" text-anchor="middle">
+    Schemat uproszczony: dorosła samica widziana z góry (głowa po lewej)
+  </text>
+</svg>

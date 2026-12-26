@@ -1,0 +1,293 @@
+/* ===== KOLORY ===== */
+/* Zmienne CSS: jak skrzynie z kolorami. Zmienisz kolor tu, a zmieni się na całej stronie. */
+:root {
+  --leaf-dark: #2f4a2a;    /* ciemna zieleń jeżyny */
+  --leaf: #4f7a3a;         /* zieleń */
+  --bark: #8a5a2b;         /* brąz jak Straszanka */
+  --bark-light: #c89b63;   /* jasny brąz */
+  --paper: #fbf7ef;        /* kremowe tło */
+  --text: #2b2118;         /* kolor tekstu */
+}
+
+/* ===== PODSTAWY ===== */
+* {
+  box-sizing: border-box; /* szerokość elementu liczy się razem z ramką */
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background: var(--paper);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+}
+
+/* ===== NAGŁÓWEK (hero) ===== */
+.hero {
+  display: flex;           /* tekst i zdjęcie obok siebie */
+  flex-wrap: wrap;         /* na telefonie zdjęcie przeskoczy pod tekst */
+  gap: 32px;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  color: white;
+  background: linear-gradient(135deg, var(--leaf-dark), var(--bark));
+}
+
+.hero-text {
+  max-width: 480px;
+}
+
+.hero-small {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.hero h1 {
+  margin: 4px 0;
+  font-size: 56px;
+}
+
+.hero-subtitle {
+  margin-top: 0;
+  font-size: 20px;
+  color: var(--bark-light);
+}
+
+.hero-photo {
+  margin: 0;
+  max-width: 340px;
+}
+
+.hero-photo img {
+  width: 100%;
+  border-radius: 16px;
+  border: 4px solid var(--bark-light);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.hero-photo figcaption {
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+/* Przycisk "Małe na sprzedaż" */
+.button {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 12px 22px;
+  border-radius: 999px;     /* bardzo zaokrąglone rogi = "pastylka" */
+  background: #f3c14b;
+  color: var(--text);
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.15s;
+}
+
+.button:hover {
+  transform: scale(1.06);   /* po najechaniu myszką lekko rośnie */
+}
+
+/* ===== MENU ===== */
+.menu {
+  position: sticky;         /* menu "przykleja się" u góry przy przewijaniu */
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 18px;
+  padding: 10px;
+  background: var(--leaf-dark);
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.menu a:hover {
+  color: #f3c14b;
+}
+
+/* ===== KARTY Z SEKCJAMI ===== */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.card {
+  margin-bottom: 24px;
+  padding: 24px 28px;
+  background: white;
+  border-radius: 16px;
+  border-left: 8px solid var(--leaf);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  scroll-margin-top: 60px;  /* żeby menu nie zasłaniało tytułu po kliknięciu linku */
+}
+
+.card h2 {
+  margin-top: 0;
+  color: var(--leaf-dark);
+}
+
+/* Lista ciekawostek z ikonkami */
+.facts {
+  list-style: none;
+  padding: 0;
+}
+
+.facts li {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* ===== TABELA ROZMIARÓW ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #e6dccb;
+}
+
+th {
+  background: var(--leaf);
+  color: white;
+}
+
+/* ===== PORÓWNYWARKA ROZMIARÓW ===== */
+.size-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.size-buttons button {
+  padding: 8px 16px;
+  border: 2px solid var(--bark);
+  border-radius: 999px;
+  background: white;
+  color: var(--bark);
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Klasa "active" dodaje JS do klikniętego przycisku */
+.size-buttons button.active {
+  background: var(--bark);
+  color: white;
+}
+
+/* Szara "linijka" i brązowy pasek w środku */
+.ruler {
+  margin-top: 16px;
+  height: 28px;
+  border-radius: 14px;
+  background: repeating-linear-gradient(90deg, #eee 0 calc(100% / 15 - 2px), #ccc 0 calc(100% / 15));
+  overflow: hidden;
+}
+
+.size-bar {
+  width: 0;                 /* na starcie pasek jest pusty */
+  height: 100%;
+  border-radius: 14px;
+  background: linear-gradient(90deg, var(--bark), var(--bark-light));
+  transition: width 0.6s ease; /* płynne wydłużanie paska */
+}
+
+.size-label {
+  font-weight: bold;
+  color: var(--bark);
+}
+
+/* ===== KAFELKI Z WARUNKAMI ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); /* tyle kolumn, ile się zmieści */
+  gap: 16px;
+}
+
+.tile {
+  padding: 16px;
+  border-radius: 12px;
+  background: #f1f6ec;
+}
+
+.tile h3 {
+  margin: 4px 0;
+  color: var(--leaf-dark);
+}
+
+.tile p {
+  margin: 0;
+}
+
+.tile-icon {
+  font-size: 32px;
+}
+
+.warning {
+  margin-top: 20px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #fff4d6;
+}
+
+/* ===== CYKL ŻYCIA ===== */
+.timeline li {
+  margin-bottom: 10px;
+}
+
+/* ===== SPRZEDAŻ ===== */
+.sale {
+  border-left-color: #f3c14b;
+  background: #fffaf0;
+}
+
+.price {
+  margin: 0;
+  font-size: 48px;
+  font-weight: bold;
+  color: var(--bark);
+}
+
+.price span {
+  font-size: 18px;
+  font-weight: normal;
+}
+
+.contact {
+  font-size: 18px;
+}
+
+/* ===== STOPKA ===== */
+footer {
+  padding: 20px;
+  text-align: center;
+  color: white;
+  background: var(--leaf-dark);
+}
+
+/* ===== TELEFONY ===== */
+/* Jeśli ekran jest wąski (telefon), zmniejszamy duży tytuł */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 40px;
+  }
+}

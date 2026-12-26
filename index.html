@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <!-- Dzięki tej linijce strona dobrze wygląda też na telefonie -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Straszanka – straszyk australijski | Małe na sprzedaż</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAGŁÓWEK: pierwsze, co widzi gość ===== -->
+  <header class="hero">
+    <div class="hero-text">
+      <p class="hero-small">Poznaj naszą hodowlę</p>
+      <h1>Straszanka 🌿</h1>
+      <p class="hero-subtitle">straszyk australijski <em>(Extatosoma tiaratum)</em></p>
+      <p>Wygląda jak suchy, pomarszczony liść z kolcami, a to żywe zwierzę! Straszanka mieszka u nas
+        w terrarium, je jeżynę i ma małe, które szukają nowego domu.</p>
+      <!-- Przycisk-link: przewija stronę do sekcji z id="sprzedaz" -->
+      <a class="button" href="#sprzedaz">Małe na sprzedaż: 20 zł →</a>
+    </div>
+    <figure class="hero-photo">
+      <img src="assets/straszanka.jpg" alt="Straszanka, brązowy kolczasty straszyk australijski, siedzi na brzegu terrarium obok gałązki jeżyny">
+      <figcaption>Straszanka w swoim terrarium</figcaption>
+    </figure>
+  </header>
+
+  <!-- ===== MENU: szybkie skoki do sekcji ===== -->
+  <nav class="menu">
+    <a href="#o-gatunku">O gatunku</a>
+    <a href="#rozmiary">Rozmiary</a>
+    <a href="#jedzenie">Jedzenie</a>
+    <a href="#warunki">Warunki</a>
+    <a href="#cykl">Cykl życia</a>
+    <a href="#sprzedaz">Sprzedaż</a>
+  </nav>
+
+  <main>
+
+    <!-- ===== SEKCJA: O GATUNKU ===== -->
+    <section id="o-gatunku" class="card">
+      <h2>🦗 Kim jest straszyk australijski?</h2>
+      <p>Straszyki to owady, które udają rośliny. Ten gatunek pochodzi z <strong>Australii</strong>
+        (z lasów na wschodzie kraju) i udaje <strong>suchy liść</strong>: ma brązowe, płaskie „płatki” na nogach
+        i małe kolce na całym ciele.</p>
+      <ul class="facts">
+        <li><span>🍂</span> <strong>Mistrz kamuflażu.</strong> Kołysze się na boki jak liść na wietrze, żeby nikt go nie zauważył.</li>
+        <li><span>🦂</span> <strong>Udaje skorpiona.</strong> Gdy się przestraszy, zawija odwłok (tył ciała) do góry. Wygląda groźnie, ale <strong>nie gryzie i nie ma jadu</strong>.</li>
+        <li><span>🐢</span> <strong>Spokojny.</strong> Większość dnia siedzi bez ruchu, a je i chodzi głównie w nocy.</li>
+        <li><span>🥚</span> <strong>Samica sama składa jaja.</strong> Nie potrzebuje do tego samca!</li>
+      </ul>
+    </section>
+
+    <!-- ===== SEKCJA: ROZMIARY (z porównywarką w JS) ===== -->
+    <section id="rozmiary" class="card">
+      <h2>📏 Jak duże są?</h2>
+      <table>
+        <thead>
+          <tr><th>Kto?</th><th>Długość</th><th>Jak wygląda?</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Maluch (zaraz po wykluciu)</td><td><strong>ok. 2 cm</strong></td><td>czarny z pomarańczową głową, biega szybko i wygląda jak mrówka</td></tr>
+          <tr><td>Podrostek (po kilku linieniach)</td><td>5–8 cm</td><td>robi się brązowy i coraz bardziej „liściasty”</td></tr>
+          <tr><td>Dorosła samica (jak Straszanka)</td><td><strong>12–15 cm</strong></td><td>gruba, ciężka, pełno kolców, prawie nie ma skrzydeł</td></tr>
+          <tr><td>Dorosły samiec</td><td>8–11 cm</td><td>chudy, z dużymi skrzydłami, umie latać</td></tr>
+        </tbody>
+      </table>
+
+      <!-- Porównywarka: kliknij przycisk, a pasek pokaże długość -->
+      <h3>Porównaj rozmiary</h3>
+      <div class="size-buttons">
+        <!-- data-cm = długość w centymetrach, data-name = podpis. JS czyta te wartości. -->
+        <button data-cm="2" data-name="Maluch">Maluch</button>
+        <button data-cm="7" data-name="Podrostek">Podrostek</button>
+        <button data-cm="10" data-name="Samiec">Samiec</button>
+        <button data-cm="14" data-name="Samica">Samica</button>
+      </div>
+      <div class="ruler">
+        <div id="size-bar" class="size-bar"></div>
+      </div>
+      <p id="size-label" class="size-label">Kliknij przycisk powyżej 👆</p>
+    </section>
+
+    <!-- ===== SEKCJA: JEDZENIE ===== -->
+    <section id="jedzenie" class="card">
+      <h2>🍃 Co je?</h2>
+      <p>Straszanka je <strong>liście jeżyny</strong>. To jej ulubione jedzenie i łatwo je znaleźć <strong>przez cały rok</strong>,
+        bo jeżyna często ma zielone liście nawet zimą.</p>
+      <ul class="facts">
+        <li><span>🌿</span> Inne liście, które też je: <strong>malina, róża, dąb, leszczyna</strong>.</li>
+        <li><span>🫙</span> Gałązki trzymamy w <strong>pojemniku z wodą z przykrywką z dziurkami</strong>. Liście dłużej są świeże, a maluchy nie wpadną do wody.</li>
+        <li><span>💧</span> Straszyk pije <strong>kropelki wody z liści</strong>, więc spryskujemy je wodą.</li>
+        <li><span>🔄</span> Liście wymieniamy na świeże, gdy zaczynają wysychać (zwykle co kilka dni).</li>
+        <li><span>⚠️</span> Liście zbieramy z dala od ulic i pól pryskanych chemią, bo opryski są dla straszyków trujące.</li>
+      </ul>
+    </section>
+
+    <!-- ===== SEKCJA: WARUNKI ŻYCIA ===== -->
+    <section id="warunki" class="card">
+      <h2>🏠 Warunki do życia</h2>
+      <div class="grid">
+        <div class="tile"><span class="tile-icon">📦</span><h3>Terrarium</h3>
+          <p><strong>Wysokie</strong>, bo straszyk linieje wisząc głową w dół. Musi mieć wysokość co najmniej
+            <strong>3× długość straszyka</strong>. Dla dorosłej samicy to np. 30 × 30 × 50 cm.</p></div>
+        <div class="tile"><span class="tile-icon">🌡️</span><h3>Temperatura</h3>
+          <p><strong>20–27°C</strong>, czyli zwykła temperatura w domu. Grzałka nie jest potrzebna.</p></div>
+        <div class="tile"><span class="tile-icon">💦</span><h3>Wilgotność</h3>
+          <p><strong>50–70%</strong>. Spryskujemy terrarium wodą <strong>co 1–2 dni</strong>, ale nie za mocno,
+            żeby nie pojawiła się pleśń.</p></div>
+        <div class="tile"><span class="tile-icon">🌬️</span><h3>Wentylacja</h3>
+          <p>Potrzebna jest <strong>siatka</strong> (np. w pokrywie), żeby powietrze się wymieniało.</p></div>
+        <div class="tile"><span class="tile-icon">🧻</span><h3>Podłoże</h3>
+          <p><strong>Ręcznik papierowy</strong> na dnie. Łatwo go wymienić i łatwo na nim znaleźć jaja.</p></div>
+        <div class="tile"><span class="tile-icon">🪵</span><h3>Wystrój</h3>
+          <p>Gałęzie i korzenie do wspinaczki oraz miejsce do zawiśnięcia przy linieniu.</p></div>
+      </div>
+      <p class="warning">⚠️ <strong>Linienie:</strong> gdy straszyk zrzuca starą skórę (żeby urosnąć), <strong>nie dotykaj go</strong>
+        i nie ruszaj terrarium. Jest wtedy bardzo delikatny.</p>
+    </section>
+
+    <!-- ===== SEKCJA: CYKL ŻYCIA ===== -->
+    <section id="cykl" class="card">
+      <h2>🔄 Od jajka do dorosłego</h2>
+      <ol class="timeline">
+        <li><strong>Jajo 🥚</strong> wygląda jak brązowe nasionko. Wykluwa się po <strong>3–9 miesiącach</strong> (czasem nawet później).</li>
+        <li><strong>Maluch 🐜</strong> ma ok. 2 cm, jest czarny i udaje mrówkę, żeby nikt go nie zjadł.</li>
+        <li><strong>Rośnie 🌱</strong> i <strong>linieje 5–6 razy</strong>. Za każdym razem jest większy i bardziej „liściasty”.</li>
+        <li><strong>Dorosły 🍂</strong> jest po ok. <strong>4–6 miesiącach</strong>. Samica żyje zwykle <strong>ok. roku</strong>, samiec krócej.</li>
+      </ol>
+    </section>
+
+    <!-- ===== SEKCJA: SPRZEDAŻ ===== -->
+    <section id="sprzedaz" class="card sale">
+      <h2>🏷️ Małe na sprzedaż</h2>
+      <p class="price">20 zł <span>za sztukę</span></p>
+      <ul class="facts">
+        <li><span>✅</span> Zdrowe maluchy od Straszanki, z naszej domowej hodowli.</li>
+        <li><span>✅</span> Dobre dla początkujących: proste jedzenie (jeżyna) i temperatura pokojowa.</li>
+        <li><span>✅</span> Na start dostajesz krótką instrukcję opieki.</li>
+        <li><span>👨‍👩‍👦</span> Jeśli masz mniej niż 18 lat, kup straszyka razem z rodzicem.</li>
+      </ul>
+      <!-- TODO: dane kontaktowe uzupełnia TATA (to dane osobowe!) -->
+      <p class="contact">📩 <strong>Kontakt:</strong> wkrótce</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>🌿 Strona hodowli Straszanki, zrobiona samodzielnie w HTML, CSS i JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

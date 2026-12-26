@@ -159,6 +159,37 @@ main {
   left: 0;
 }
 
+/* ===== GALERIA ===== */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* tyle kolumn, ile się zmieści */
+  gap: 16px;
+}
+
+.gallery figure {
+  margin: 0;
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 3 / 4;      /* zdjęcia z telefonu: 3 szerokości na 4 wysokości */
+  object-fit: cover;        /* gdyby jakieś zdjęcie miało inne proporcje, przytnie je równo */
+  border-radius: 12px;
+  border: 3px solid var(--bark-light);
+  transition: transform 0.2s;
+}
+
+.gallery img:hover {
+  transform: scale(1.03);   /* po najechaniu myszką zdjęcie lekko rośnie */
+}
+
+.gallery figcaption {
+  margin-top: 6px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--bark);
+}
+
 /* ===== TABELA ROZMIARÓW ===== */
 table {
   width: 100%;
